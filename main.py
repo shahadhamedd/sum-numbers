@@ -1,11 +1,11 @@
-# sum of 20 numbers (branch-20)
+# sum of 30 numbers (branch-30)
 
 total = 0
 
-for i in range(20):
+for i in range(30):
     num = int(input(f"Enter number {i+1}: "))
     total += num
 
-print("Sum of 20 numbers:", total)
+print("Sum of 30 numbers:", total)
 
 
